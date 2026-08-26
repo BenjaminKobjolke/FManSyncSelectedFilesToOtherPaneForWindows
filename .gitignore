@@ -1,0 +1,4 @@
+.claude/
+/PLAN_*.md
+__pycache__/
+tmp/commit_msg.tmp
